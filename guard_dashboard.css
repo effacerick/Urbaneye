@@ -1,0 +1,322 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: #fff;
+    padding: 0 2rem;
+    height: 60px;
+}
+.nav-left a, .logo {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 1.5rem;
+    font-weight: bold;
+}
+.logo {
+    font-size: 1.3rem;
+    margin-right: 2rem;
+}
+.nav-right {
+    position: relative;
+}
+.profile-dropdown {
+    position: relative;
+    display: inline-block;
+}
+.profile-icon {
+    background: #007bff;
+    color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.profile-info {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: #fff;
+    color: #222;
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    z-index: 1;
+    margin-top: 10px;
+    padding: 1rem;
+    text-align: left;
+}
+.profile-info.show {
+    display: block;
+}
+.profile-info span {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.profile-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.profile-info ul li {
+    margin: 0.5rem 0;
+}
+.profile-info ul li a {
+    color: #007bff;
+    text-decoration: none;
+}
+main {
+    padding: 2rem;
+}
+.dashboard-section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.dashboard-section h2 {
+    margin-top: 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+    color: white !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #333;
+    vertical-align: top;
+}
+
+tr:hover {
+    background-color: #f8f9fa;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 1rem;
+        height: auto;
+        min-height: 60px;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 1rem;
+    }
+    
+    .nav-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .nav-left a, .logo {
+        margin-right: 0;
+        margin-bottom: 5px;
+        padding: 8px 12px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 4px;
+        text-align: center;
+        min-width: 120px;
+    }
+    
+    .logo {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+    
+    .nav-right {
+        position: static;
+    }
+    
+    .profile-dropdown {
+        position: static;
+    }
+    
+    .profile-info {
+        position: static;
+        margin-top: 15px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+    
+    .dashboard-section {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .dashboard-section h2 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+    
+    table {
+        font-size: 14px;
+        margin-top: 0.5rem;
+    }
+    
+    th, td {
+        padding: 0.5rem 0.3rem;
+        font-size: 12px;
+    }
+    
+    th {
+        font-size: 11px;
+        padding: 0.4rem 0.2rem;
+    }
+    
+    /* Make table scrollable on mobile */
+    .incident-table {
+        overflow-x: auto;
+        display: block;
+        white-space: nowrap;
+    }
+    
+    .incident-table thead,
+    .incident-table tbody,
+    .incident-table tr {
+        display: block;
+    }
+    
+    .incident-table th,
+    .incident-table td {
+        display: block;
+        text-align: left;
+        padding: 8px 12px;
+        border-bottom: 1px solid #eee;
+        white-space: normal;
+    }
+    
+    .incident-table th {
+        background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+        color: white !important;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+    
+    .incident-table td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+        color: #666;
+        font-size: 11px;
+        text-transform: uppercase;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 10px;
+    }
+    
+    .nav-left a, .logo {
+        font-size: 14px;
+        padding: 6px 10px;
+        min-width: 100px;
+    }
+    
+    main {
+        padding: 0.5rem;
+    }
+    
+    .dashboard-section {
+        padding: 0.8rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .dashboard-section h2 {
+        font-size: 1.2rem;
+    }
+    
+    th, td {
+        padding: 0.4rem 0.2rem;
+        font-size: 11px;
+    }
+    
+    .profile-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+}
+
+/* Tablet Responsive Design */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .navbar {
+        padding: 0 1.5rem;
+    }
+    
+    .nav-left a, .logo {
+        margin-right: 1rem;
+    }
+    
+    main {
+        padding: 1.5rem;
+    }
+    
+    .dashboard-section {
+        padding: 1.3rem;
+    }
+}
+
+/* Large Screen Optimization */
+@media (min-width: 1025px) {
+    .navbar {
+        padding: 0 3rem;
+    }
+    
+    .nav-left a:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 4px;
+        transition: background 0.3s ease;
+    }
+    
+    .profile-icon:hover {
+        background: #0056b3;
+        transition: background 0.3s ease;
+    }
+}
+

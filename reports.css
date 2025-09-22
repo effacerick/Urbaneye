@@ -1,0 +1,241 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f1f1;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+}
+
+th {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+td {
+    vertical-align: top;
+    word-break: break-word;
+}
+
+/* Pagination Styles */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+    gap: 5px;
+}
+
+.pagination-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 2px;
+    text-decoration: none;
+    color: #2980b9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    min-width: 35px;
+    text-align: center;
+}
+
+.pagination-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #2980b9;
+}
+
+.pagination-btn.active {
+    background-color: #2980b9;
+    color: white;
+    border-color: #2980b9;
+}
+
+.pagination-btn.active:hover {
+    background-color: #1e6091;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    body {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .container {
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    /* Make table responsive */
+    table {
+        font-size: 14px;
+        overflow-x: auto;
+        display: block;
+        white-space: nowrap;
+    }
+    
+    table thead,
+    table tbody,
+    table tr {
+        display: block;
+    }
+    
+    thead {
+        background: linear-gradient(135deg, #2c3e50, #34495e);
+        color: white;
+    }
+    
+    th {
+        background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+        color: white !important;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+        position: sticky;
+        top: 0;
+    }
+    
+    th, td {
+        display: block;
+        text-align: left;
+        padding: 8px 10px;
+        border-bottom: 1px solid #ddd;
+        white-space: normal;
+    }
+    
+    table td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+        color: #666;
+        font-size: 10px;
+        text-transform: uppercase;
+    }
+    
+    tbody tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+    
+    tbody tr:hover {
+        background-color: #f1f1f1;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+        gap: 3px;
+        margin: 20px 0;
+    }
+    
+    .pagination-btn {
+        padding: 6px 10px;
+        font-size: 13px;
+        min-width: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 15px auto;
+        padding: 10px;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+    
+    table {
+        font-size: 12px;
+    }
+    
+    th, td {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+    
+    th {
+        font-size: 10px;
+    }
+    
+    .pagination-btn {
+        padding: 5px 8px;
+        font-size: 12px;
+        min-width: 25px;
+    }
+}
+
+/* Tablet Responsive Design */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 25px;
+    }
+    
+    table {
+        font-size: 15px;
+    }
+}
+
+/* Large Screen Optimization */
+@media (min-width: 1025px) {
+    .container {
+        max-width: 1200px;
+    }
+    
+    table {
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    tbody tr:hover {
+        background-color: #f1f1f1;
+        transition: background-color 0.3s ease;
+    }
+}

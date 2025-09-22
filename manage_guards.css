@@ -1,0 +1,210 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+h1 { color: #333; }
+form { background: #f4f4f4; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+input, textarea { width: 60%; padding: 8px; margin: 5px 0; border-radius: 5px; border: 1px solid #ccc; }
+button { padding: 8px 15px; background: #28a745; color: white; border: none; cursor: pointer; }
+button:hover { background: #218838; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+th { 
+    background: linear-gradient(135deg, #2c3e50, #34495e); 
+    color: white; 
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+.message { padding: 10px; background: #e2e3e5; border: 1px solid #ccc; margin-bottom: 10px; }
+
+/* Pagination Styles */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+    gap: 5px;
+}
+
+.pagination-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 2px;
+    text-decoration: none;
+    color: #2980b9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    min-width: 35px;
+    text-align: center;
+}
+
+.pagination-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #2980b9;
+}
+
+.pagination-btn.active {
+    background-color: #2980b9;
+    color: white;
+    border-color: #2980b9;
+}
+
+.pagination-btn.active:hover {
+    background-color: #1e6091;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    body { 
+        margin: 15px; 
+        font-size: 14px;
+    }
+    
+    h1 { 
+        font-size: 1.8rem; 
+        text-align: center;
+    }
+    
+    form { 
+        padding: 15px; 
+        margin-bottom: 15px; 
+    }
+    
+    input, textarea { 
+        width: 100% !important; 
+        padding: 10px; 
+        margin: 5px 0; 
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    button { 
+        width: 100%;
+        padding: 10px; 
+        font-size: 16px;
+    }
+    
+    table { 
+        font-size: 14px;
+        overflow-x: auto;
+        display: block;
+        white-space: nowrap;
+    }
+    
+    table thead,
+    table tbody,
+    table tr {
+        display: block;
+    }
+    
+    table th, 
+    table td { 
+        display: block;
+        text-align: left;
+        padding: 8px 10px; 
+        border: 1px solid #ccc; 
+        white-space: normal;
+    }
+    
+    table th {
+        background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+        color: white !important;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        position: sticky;
+        top: 0;
+    }
+    
+    table td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+        color: #666;
+        font-size: 10px;
+        text-transform: uppercase;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+        gap: 3px;
+        margin: 20px 0;
+    }
+    
+    .pagination-btn {
+        padding: 6px 10px;
+        font-size: 13px;
+        min-width: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    body { 
+        margin: 10px; 
+    }
+    
+    h1 { 
+        font-size: 1.6rem; 
+    }
+    
+    form { 
+        padding: 12px; 
+    }
+    
+    input, textarea { 
+        padding: 8px; 
+        font-size: 14px;
+    }
+    
+    button { 
+        padding: 8px; 
+        font-size: 14px;
+    }
+    
+    table { 
+        font-size: 12px;
+    }
+    
+    table th, 
+    table td { 
+        padding: 6px 8px; 
+    }
+    
+    .pagination {
+        gap: 2px;
+        margin: 15px 0;
+    }
+    
+    .pagination-btn {
+        padding: 5px 8px;
+        font-size: 12px;
+        min-width: 25px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    body { 
+        margin: 25px; 
+    }
+    
+    input, textarea { 
+        width: 70%; 
+    }
+    
+    table { 
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1025px) {
+    body { 
+        margin: 30px; 
+    }
+    
+    .container {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
